@@ -1,16 +1,18 @@
-### UNIVERSIDAD NACIONAL DE COLOMBIA
-### FACULTAD DE INGENIERÍA
-### Departamento de Ingeniería Eléctrica y Electrónica
-## Sistemas Embebidos 2016-2
+##UNIVERSIDAD NACIONAL DE COLOMBIA 
+###FACULTAD DE INGENIERÍA
+###Departamento de Ingeniería Eléctrica y Electrónica
+###Sistemas Embebidos 2016-2
 
-### ELSBike:
+# ELSBike:
 Electronic Loan System Bike
 (Sistema de préstamo electrónico de bicicletas)
 
 ![Portada](http://noticiasdealcorcon.com/wp-content/uploads/2011/07/prestamo-bicicletas.jpg)
 
 Integrantes:
+
 Juan David Guevara Rodriguez jdguevarar@unal.edu.co
+
 Nelson Leonardo Tovar Orjuela nltovaro@unal.edu.co
 
 
