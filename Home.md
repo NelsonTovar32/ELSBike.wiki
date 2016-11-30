@@ -10,8 +10,9 @@ Electronic Loan System Bike
 ![Portada](http://noticiasdealcorcon.com/wp-content/uploads/2011/07/prestamo-bicicletas.jpg)
 
 Integrantes:
-Nelson Leonardo Tovar Orjuela nltovaro@unal.edu.co
 Juan David Guevara Rodriguez jdguevarar@unal.edu.co
+Nelson Leonardo Tovar Orjuela nltovaro@unal.edu.co
+
 
 ***
 ¿Que es ELSBike?
