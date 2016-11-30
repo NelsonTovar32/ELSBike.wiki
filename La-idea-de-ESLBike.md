@@ -8,8 +8,12 @@
 1. Guardará información estadística en la base de datos para la evaluación y el mantenimiento del sistema.
 
 ## Elementos Hardware a utilizar:
-1. Comunicación NFC:
+1.  Comunicación NFC:
 Para la identificación de los usuarios mediante las tarjetas personales, se utilizará el sensor PN512 NFC integrado en la tarjeta de desarrollo MatrixCreator.
+
+![NFC](http://fotos.subefotos.com/8d333250362f7285ef8fb1a19c630fd1o.jpg)
+
+
 1. Sistema de bloqueo electromecánico por slots:
 En cada uno de los compartimentos donde se ubican las bicicletas habrá una cerradura que funciona a partir del principio  de atracción entre un electroimán y una placa metálica, en este proyecto se usará una cerradura del modo “Fail Secure” en el cual mientras no haya una activación que cree una corriente eléctrica en el dispositivo no se abrirá.
 1. Sistema de detección de bicicletas por slots:
